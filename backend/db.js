@@ -6,7 +6,7 @@ const pool = new Pool({
   password: "senai",
   host: "localhost",
   port: 5432,
-  database: "cursosdb",
+  database: "curso-app",
 });
 
 export default pool;
